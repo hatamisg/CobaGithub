@@ -14,6 +14,10 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            Text("ini fitur profile")
+            Text("ini fitur profile 2")
+            Text("nongsa")
+                
         }
         .padding()
     }
