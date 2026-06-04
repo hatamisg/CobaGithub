@@ -17,6 +17,8 @@ struct ContentView: View {
             Spacer()
             Text("Ini Leaderboard")
                 .font(.title)
+            Text("woww")
+                .font(.body)
         }
         .padding(100)
     }
